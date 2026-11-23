@@ -1,0 +1,25 @@
+<htpl>
+  <func name="red" params="s: string" returns="string">
+    <return value="chr(27) + '[31m' + s + chr(27) + '[0m'" />
+  </func>
+
+  <func name="green" params="s: string" returns="string">
+    <return value="chr(27) + '[32m' + s + chr(27) + '[0m'" />
+  </func>
+
+  <func name="yellow" params="s: string" returns="string">
+    <return value="chr(27) + '[33m' + s + chr(27) + '[0m'" />
+  </func>
+
+  <func name="blue" params="s: string" returns="string">
+    <return value="chr(27) + '[34m' + s + chr(27) + '[0m'" />
+  </func>
+
+  <func name="bold" params="s: string" returns="string">
+    <return value="chr(27) + '[1m' + s + chr(27) + '[0m'" />
+  </func>
+
+  <func name="dim" params="s: string" returns="string">
+    <return value="chr(27) + '[2m' + s + chr(27) + '[0m'" />
+  </func>
+</htpl>

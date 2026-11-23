@@ -1,0 +1,6 @@
+{
+  "description": "Terminal colours and styles for HTPL programs.",
+  "main": "gadget.htpl",
+  "name": "ansi",
+  "version": "0.1.0"
+}
